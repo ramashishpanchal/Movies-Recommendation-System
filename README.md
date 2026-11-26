@@ -103,9 +103,9 @@ movie-recommender-system/
    ```
 
 
-### Docker image
+## Docker image
 
-https://hub.docker.com/repository/docker/ramashishpanchal/recommend_movies/general
+https://hub.docker.com/r/ramashishpanchal/recommend_movies
 
 ## Example Output
 
