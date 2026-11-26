@@ -105,7 +105,7 @@ movie-recommender-system/
 
 ### Docker image
 
-
+https://hub.docker.com/repository/docker/ramashishpanchal/recommend_movies/general
 
 ## Example Output
 
@@ -113,14 +113,11 @@ movie-recommender-system/
 
 **Top 5 Recommendations:**
 
-1. Batman Begins
-2. The Dark Knight Rises
-3. Batman
-4. Batman Returns
-5. Batman Forever
-
-
-
+1. Avatar 2
+2. The Inhabited Island
+3. Thor: Ragnarok
+4. Moontrap: Target Earth
+5. A Trip to the Moon
 
 
 
