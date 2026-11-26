@@ -18,9 +18,9 @@ app.add_middleware(
 
 
 
-# BASE_DIR = "app/src/data" 
+BASE_DIR = "/app/src/data"
 
-BASE_DIR = "../data"       #need to change base dir when creating a docker file
+# BASE_DIR = "../data"       #need to change base dir when creating a docker file
 
 DF_PATH=os.path.join(BASE_DIR,"intermediate/intermediate_data.csv") # it add '/' symbol 
 INDICES_PATH=os.path.join(BASE_DIR,"processed/indices.pkl")
@@ -40,7 +40,7 @@ with open(f"{BASE_DIR}/processed/tfidf.pkl","rb") as f:
     tfidf = pickle.load(f)
 
 
-@app.get("/api/v1")
+@app.get("/api/v1/content")
 def recommend(title:str,n:int=10):
     title=title.strip().title()
     if title not in indices:
